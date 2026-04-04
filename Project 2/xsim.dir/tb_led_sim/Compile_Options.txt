@@ -1,0 +1,1 @@
+"work.tb_led" -debug "typical" -s "tb_led_sim" 

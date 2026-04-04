@@ -1,0 +1,23 @@
+#-----------------------------------------------------------
+# xsim v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Mon Feb  9 00:39:45 2026
+# Process ID: 3008
+# Current directory: C:/Users/lenovo/Documents/FPGA/Projects/LED
+# Command line: xsim.exe -source {xsim.dir/tb_led_sim/xsim_script.tcl}
+# Log file: C:/Users/lenovo/Documents/FPGA/Projects/LED/xsim.log
+# Journal file: C:/Users/lenovo/Documents/FPGA/Projects/LED\xsim.jou
+#-----------------------------------------------------------
+start_gui
+source xsim.dir/tb_led_sim/xsim_script.tcl
+run all
+run 10 us
+run all
+add_wave {{/tb_led/key}} 
+current_wave_config {Untitled 1}
+add_wave {{/tb_led/led}} 
+run all
+run all
+restart
+run all

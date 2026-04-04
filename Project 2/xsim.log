@@ -1,0 +1,37 @@
+#-----------------------------------------------------------
+# xsim v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Mon Feb  9 00:39:45 2026
+# Process ID: 3008
+# Current directory: C:/Users/lenovo/Documents/FPGA/Projects/LED
+# Command line: xsim.exe -source {xsim.dir/tb_led_sim/xsim_script.tcl}
+# Log file: C:/Users/lenovo/Documents/FPGA/Projects/LED/xsim.log
+# Journal file: C:/Users/lenovo/Documents/FPGA/Projects/LED\xsim.jou
+#-----------------------------------------------------------
+start_gui
+source xsim.dir/tb_led_sim/xsim_script.tcl
+# set_param project.enableReportConfiguration 0
+# load_feature core
+# current_fileset
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2020.2/data/ip'.
+current_fileset: Time (s): cpu = 00:00:10 ; elapsed = 00:00:07 . Memory (MB): peak = 1196.242 ; gain = 0.000
+# xsim {tb_led_sim} -autoloadwcfg
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+run all
+$finish called at time : 150 ns : File "C:/Users/lenovo/Documents/FPGA/Projects/LED/sim/tb_led.v" Line 26
+run 10 us
+run all
+add_wave {{/tb_led/key}} 
+current_wave_config {Untitled 1}
+Untitled 1
+add_wave {{/tb_led/led}} 
+run all
+run all
+restart
+INFO: [Simtcl 6-17] Simulation restarted
+run all
+$finish called at time : 150 ns : File "C:/Users/lenovo/Documents/FPGA/Projects/LED/sim/tb_led.v" Line 26

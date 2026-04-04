@@ -1,0 +1,16 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "FPGA: XSim simulate (Vivado)",
+      "type": "shell",
+      "command": "cmd",
+      "args": [
+        "/c",
+        "call D:\\Xilinx\\Vivado\\2020.2\\settings64.bat && vivado -mode batch -source scripts\\sim.tcl"
+      ],
+      "group": "build",
+      "problemMatcher": []
+    }
+  ]
+}

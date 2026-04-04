@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/lenovo/Documents/FPGA/Projects/LED/rtl/led.v" into library work
+INFO: [VRFC 10-311] analyzing module led
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/lenovo/Documents/FPGA/Projects/LED/sim/tb_led.v" into library work
+INFO: [VRFC 10-311] analyzing module tb_led
