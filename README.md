@@ -18,7 +18,7 @@ Verilog HDL
 Icarus Verilog + GTKWave for simulation
 
 # Project Structure
----
+
 src/
  ├─ rtl/
  │   └─ led.v
@@ -36,7 +36,7 @@ constraints/ → FPGA pin mapping
 build/ → Vivado project files
 
 # How to Run
----
+
 1. Open project
   Open the Vivado project:
   build/vivado/blink_led_key.xpr
@@ -51,7 +51,7 @@ build/ → Vivado project files
   Click Program Device
 
 # Expected Result
----
+
 LED stays OFF by default
 Pressing the button turns the LED ON
 Releasing the button turns it OFF
