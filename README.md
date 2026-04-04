@@ -30,6 +30,7 @@ src/
 build/
  └─ vivado/
      └─ blink_led_key.xpr
+
 rtl/ → design source code
 tb/ → testbench
 constraints/ → FPGA pin mapping
