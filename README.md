@@ -18,7 +18,7 @@ Verilog HDL
 Icarus Verilog + GTKWave for simulation
 
 # Project Structure
-
+```
 src/
  ├─ rtl/
  │   └─ led.v
@@ -34,7 +34,7 @@ rtl/ → design source code
 tb/ → testbench
 constraints/ → FPGA pin mapping
 build/ → Vivado project files
-
+```
 # How to Run
 
 1. Open project
