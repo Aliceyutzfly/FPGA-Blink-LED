@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sat Apr  4 12:55:04 2026
+# Process ID: 27256
+# Current directory: C:/Users/lenovo/Documents/FPGA/Pushed Projects/Blink LED/build/blink_led_key.runs/synth_1
+# Command line: vivado.exe -log led.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source led.tcl
+# Log file: C:/Users/lenovo/Documents/FPGA/Pushed Projects/Blink LED/build/blink_led_key.runs/synth_1/led.vds
+# Journal file: C:/Users/lenovo/Documents/FPGA/Pushed Projects/Blink LED/build/blink_led_key.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source led.tcl -notrace
