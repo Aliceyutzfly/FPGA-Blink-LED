@@ -1,7 +1,7 @@
 A simple LED control project implemented on the Opendv ZYNQ-7020 FPGA board using Verilog and Vivado.
 
 # Overview
----
+
 This project demonstrates a basic FPGA workflow by controlling an onboard LED using a push button.
 
 When the button is not pressed → LED is OFF
@@ -12,7 +12,7 @@ The design is implemented using a simple combinational logic operation:
 assign led = ~key;
 
 # Tools Used
----
+
 Vivado Design Suite
 Verilog HDL
 Icarus Verilog + GTKWave for simulation
